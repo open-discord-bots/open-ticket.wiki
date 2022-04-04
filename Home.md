@@ -5,6 +5,11 @@
 Open-Ticket is one of the most advanced open-source ticketing systems for discord.
 There are monthly updates & many features like transcripts & buttons.
 
+## last announcement
+take a look at the features for v1.4.0!
+
+[click here](https://github.com/DJj123dj/open-ticket/discussions/3)
+
 # features
 - discord interaction buttons
 - transcripts
