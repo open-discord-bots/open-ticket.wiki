@@ -1,11 +1,11 @@
 ## config.json
-- bot_name ➜ the name from the bot _**type: string**_
-- main_color ➜ the color used in embeds _**type: hex color (#000000)**_
-- auth_token ➜ your bot's token _**type: string**_
-- botperms_role ➜ this role can do all admin commands from the bot _**type: discord role id**_
-- prefix ➜ the prefix _**type: string**_
-- logs ➜ enable logs _**type: boolean**_
-- credits ➜ disable the credits _**type: boolean**_
+- bot_name ➜ the name from the bot _**string**_
+- main_color ➜ the color used in embeds _**hex color (#000000)**_
+- auth_token ➜ your bot's token _**string**_
+- botperms_role ➜ this role can do all admin commands from the bot _**discord role id**_
+- prefix ➜ the prefix _**string**_
+- logs ➜ enable logs _**boolean**_
+- credits ➜ disable the credits _**boolean**_
 
 ### status
 (the status from the bot)
