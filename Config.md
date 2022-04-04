@@ -1,4 +1,4 @@
-# config.json
+## config.json
 - bot_name ➜ the name from the bot _**type: string**_
 - main_color ➜ the color used in embeds _**type: hex color (#000000)**_
 - auth_token ➜ your bot's token _**type: string**_
@@ -7,12 +7,14 @@
 - logs ➜ enable logs _**type: boolean**_
 - credits ➜ disable the credits _**type: boolean**_
 
-## status: (the status from the bot)
+### status
+(the status from the bot)
 - enabled ➜ enable status _**type: boolean**_
 - type ➜ set the status type _**type: string (PLAYING | LISTENING | WATCHING | CUSTOM)**
 - text ➜ set the status text _**type: string**_
 
-## system: (the configuration for the ticket system)
+## system
+(the configuration for the ticket system)
 - ticket_channel ➜ channel where you are going to set `!ticket msg` _**type: discord channel id**_
 - max_allowed_tickets ➜ the maximum allowed tickets per person _**type: number**_
 - enable_DM_Messages ➜ enable DM messages _**type: boolean**_
@@ -23,16 +25,18 @@
 - enable_transcript ➜ enable the transcript _**type: boolean**_
 - transcript_channel ➜ the transcript channel id _**type: discord channel id**_
 
-## messages: (general, dm, ticket)
+## messages
+(general, dm, ticket)
 - nopermissions ➜ the message when someone doesn't have permissions _**type: string**_
 - alreadyCreated ➜ if you have too much tickets open _**type: string**_
 - newTicket ➜ when you create a new ticket _**type: string**_
 - closeTicket ➜ when you close a ticket _**type: string**_
 - newTicketEmbed ➜ the first message in the ticket channel _**type: string**
 
-## layout: (ticketEmbed, ticketMsg, transcript)
-`transcript` doesn't have all the options
+## layout
+(ticketEmbed, ticketMsg, transcript)
 
+**WARNING:** `transcript` doesn't have all the options
 - customColorEnabled ➜ custom embed color enabled _**type: boolean**
 - customColor ➜ the custom color _**type: hex color (#000000)**
 - footerEnabled ➜ custom footer enabled _**type: boolean**
@@ -40,9 +44,10 @@
 - thumbnailEnabled ➜ custom thumbnail enabled _**type: boolean**
 - thumbnailURL ➜ the image _**type: string**
 
-## options: (per ticket)
-color is not needed when `isURL` is `true`
+## options
+(per ticket)
 
+**WARNING:** color is not needed when `isURL` is `true`
 - enabled ➜ enable this ticket _**type: boolean**
 - icon ➜ the button emoji _**type: emoji or custom emoji**
 - description ➜ ticket description _**type: string**
@@ -52,8 +57,8 @@ color is not needed when `isURL` is `true`
 - isURL ➜ create link to a website instead of a normal ticket _**type: boolean**
 - url ➜ the website to go to _**type: string**
 
-# thanks for using open-ticket
-I didn't know that open-tickets was going to be so much used. I will be creating more updates in the future!
+# thanks for using open ticket
+I didn't know that open ticket was going to be used so much. I will be creating more updates in the future!
 
 If you have an idea for new updates you can always say it in my discord server!
 
