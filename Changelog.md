@@ -6,31 +6,35 @@
 - "enabled" option for status
 - better console logs
 - enable logs option to config
-**fixed**
+
+**fixed:**
 - a bug that crashed the bot on using the command !resetdatabase
 - "member_role" in config is optional but not recommended
 - fixed crash on startup
 - fixed bug where the bot crashes by using transcripts
 - changed package.json
-**removed**
+
+**removed:**
 - "canvas" library is not longer required
 - removed "server_icon" & "server_name" from config
 
 # v1.3.1
-## added:
+**added:**
 - Q&A in the README.md
 - v1.4.0 announcement
-## fixed
+
+**fixed:**
 - a bug that happend when you created too much tickets
 - deprecation warnings (setAuthor & setFooter)
 - the logo in README.md is smaller now
 - markdown files relocated
 - fixed a bug that some messages appeared in Dutch
-## removed
+
+**removed:**
 - nothing
 
 # v1.3.0
-## added:
+**added:**
 - now its possible to create 6 tickets instead of 4
 - you can edit the number of tickets per user now
 - you can edit & enable/disable all messages
@@ -39,55 +43,67 @@
 - updated config.json
 - updated README.md
 - a new type of button is here: website links
-## fixed
+
+**fixed:**
 - nothing at the moment :)
-## removed
+
+**removed:**
 - nothing
 
 # v1.2.2
-## added:
+**added:**
 - nothing
-## fixed:
+
+**fixed:**
 - a bug that caused the `warn "message" event deprecated` to be displayed every time you start the bot in the console.
 - a visual bug that caused the categories from `!ticket msg` to be displayed in a wrong pattern.
-## removed:
+
+**removed:**
 - nothing
 
 # v1.2.1
-## added:
+**added:**
 - you can disable credits in config.json
-## fixed:
+
+**fixed:**
 - a bug that crashed the bot on startup
-## removed
+
+**removed:**
 - nothing
 
 # v1.2.0
-## added:
+**added:**
 - the bot is in english now
 - you can choose your own ticket options now
 - added !resetdatabase
 - updated README.md
-## fixed:
+
+**fixed:**
 - the first bugs
-## removed:
+
+**removed:**
 - some useless commands
 
 # v1.1.1
-## added:
+**added:**
 - added "status" options in config.json
-## fixed:
+
+**fixed:**
 - fixed a bug where the bot's status could be "playing highmt".
-## removed:
+
+**removed:**
 - nothing
 
 # v1.1.0
-## added:
+**added:**
 - option to choose your own prefix
 - enable/disable transcripts
 - enable/disable categories
-## fixed:
+
+**fixed:**
 - the bot crashed sometimes
-## removed:
+
+**removed:**
 - credits
 
 # v1.0.0
