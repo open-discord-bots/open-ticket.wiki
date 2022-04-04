@@ -10,7 +10,7 @@
 ### status
 (the status from the bot)
 - enabled ➜ enable status _**type: boolean**_
-- type ➜ set the status type _**type: string (PLAYING | LISTENING | WATCHING | CUSTOM)**
+- type ➜ set the status type _**type: string (PLAYING | LISTENING | WATCHING | CUSTOM)**_
 - text ➜ set the status text _**type: string**_
 
 ### system
@@ -31,33 +31,33 @@
 - alreadyCreated ➜ if you have too much tickets open _**type: string**_
 - newTicket ➜ when you create a new ticket _**type: string**_
 - closeTicket ➜ when you close a ticket _**type: string**_
-- newTicketEmbed ➜ the first message in the ticket channel _**type: string**
+- newTicketEmbed ➜ the first message in the ticket channel _**type: string**_
 
 ### layout
 (ticketEmbed, ticketMsg, transcript)
 
 **WARNING:** `transcript` doesn't have all the options
-- customColorEnabled ➜ custom embed color enabled _**type: boolean**
-- customColor ➜ the custom color _**type: hex color (#000000)**
-- footerEnabled ➜ custom footer enabled _**type: boolean**
-- footer ➜ the custom footer _**type: string**
-- thumbnailEnabled ➜ custom thumbnail enabled _**type: boolean**
-- thumbnailURL ➜ the image _**type: string**
+- customColorEnabled ➜ custom embed color enabled _**type: boolean**_
+- customColor ➜ the custom color _**type: hex color (#000000)**_
+- footerEnabled ➜ custom footer enabled _**type: boolean**_
+- footer ➜ the custom footer _**type: string**_
+- thumbnailEnabled ➜ custom thumbnail enabled _**type: boolean**_
+- thumbnailURL ➜ the image _**type: string**_
 
 ### options
 (per ticket)
 
 **WARNING:** color is not needed when `isURL` is `true`
-- enabled ➜ enable this ticket _**type: boolean**
-- icon ➜ the button emoji _**type: emoji or custom emoji**
-- description ➜ ticket description _**type: string**
-- name ➜ ticket name _**type: string**
-- channel_prefix ➜ ticket prefix _**type: string**
-- color ➜ button color _**type: string (red|green|blue|gray|none)**
-- isURL ➜ create link to a website instead of a normal ticket _**type: boolean**
-- url ➜ the website to go to _**type: string**
+- enabled ➜ enable this ticket _**type: boolean**_
+- icon ➜ the button emoji _**type: emoji or custom emoji**_
+- description ➜ ticket description _**type: string**_
+- name ➜ ticket name _**type: string**_
+- channel_prefix ➜ ticket prefix _**type: string**_
+- color ➜ button color _**type: string (red|green|blue|gray|none)**_
+- isURL ➜ create link to a website instead of a normal ticket _**type: boolean**_
+- url ➜ the website to go to _**type: string**_
 
-### thanks for using open ticket
+## thanks for using open ticket
 I didn't know that open ticket was going to be used so much. I will be creating more updates in the future!
 
 If you have an idea for new updates you can always say it in my discord server!
