@@ -4,16 +4,16 @@ You can install the latest version of node.js on their [website](https://nodejs.
 ### How to install all the npm packages?
 If you installed node.js successful, you can run `npm install` in the command prompt and all the required modules will be installed.
 
-## Where is the config file documentation?
+### Where is the config file documentation?
 You can find it [here](...)
 
-**How to start the bot?**
+### How to start the bot?
 If you successfully installed all the npm modules (see above), you can run `npm start`
 
-## Do I need to know discord.js?
+### Do I need to know discord.js?
 Technically not, but it is useful to know if there is an error.
 
-## Why do I get this error?
+### Why do I get this error?
 **Invalid token:**
 
 _Your discord token is not correct, try to look in the config.json file if it's the correct token._
@@ -22,4 +22,5 @@ _Your discord token is not correct, try to look in the config.json file if it's 
 
 _You must enable all the **Gateaway Intents** in the developer panel in the "bot" tab_
 
+## Other errors
 **Report other errors to the discord server!**
