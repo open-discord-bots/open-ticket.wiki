@@ -6,5 +6,16 @@ Open-Ticket is one of the most advanced open-source ticketing systems for discor
 There are monthly updates & many features like transcripts & buttons.
 
 # features
+- discord interaction buttons
+- transcripts
+- add/remove users from ticket
+- custom colors & name
+- create custom ticket names, icons & colors
+- create url buttons for websites
+- uses discord.js 13
+- configure your own ticket options
+- remove credits if you want
+- up to 6 tickets at the same time
+- change all bot messages
 
 # screenshots
