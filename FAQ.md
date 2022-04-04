@@ -1,7 +1,7 @@
-## How to install node.js 16?
+### How to install node.js 16?
 You can install the latest version of node.js on their [website](https://nodejs.org/en/download/). You also need `npm`!
 
-## How to install all the npm packages?
+### How to install all the npm packages?
 If you installed node.js successful, you can run `npm install` in the command prompt and all the required modules will be installed.
 
 ## Where is the config file documentation?
