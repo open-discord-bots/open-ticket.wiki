@@ -19,4 +19,4 @@ There are monthly updates & many features like transcripts & buttons.
 - change all bot messages
 
 # screenshots
-SoonTM
+Soon™️
