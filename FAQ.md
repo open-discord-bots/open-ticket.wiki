@@ -5,7 +5,7 @@ You can install the latest version of node.js on their [website](https://nodejs.
 If you installed node.js successful, you can run `npm install` in the command prompt and all the required modules will be installed.
 
 ### Where is the config file documentation?
-You can find it [here](...)
+You can find it [here](Config)
 
 ### How to start the bot?
 If you successfully installed all the npm modules (see above), you can run `npm start`
