@@ -1,3 +1,2 @@
 # open-ticket wiki
-## config
-[Old](/idk)
+### [home](/DJj123dj/open-ticket/wiki/Home)
