@@ -66,4 +66,5 @@ open-tickets v1.3.2
 
 # config for v1.4.0 beta
 > ⚠️ This is the new config file! ⚠️ 
+> 
 > So don't use this yet
