@@ -1,5 +1,8 @@
 # open-ticket wiki
 ### [home](/DJj123dj/open-ticket/wiki/Home)
+- [about](/DJj123dj/open-ticket/wiki/Home#about)
+- [features](/DJj123dj/open-ticket/wiki/Home#features)
+- [images](/DJj123dj/open-ticket/wiki/Home#images)
 ### [installation](/DJj123dj/open-ticket/wiki/Instalation)
 ### [running](/DJj123dj/open-ticket/wiki/Running)
 ### config
