@@ -1,4 +1,4 @@
-## node.js
+## node.js 16
 **You need node.js 16 to run this project!**
 
 ### global installation
