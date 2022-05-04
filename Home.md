@@ -28,5 +28,5 @@ take a look at the features for v1.4.0!
 - up to 6 tickets at the same time
 - change all bot messages
 
-# screenshots
+# images
 Soon™️
