@@ -63,8 +63,3 @@ I didn't know that open ticket was going to be used so much. I will be creating 
 If you have an idea for new updates you can always say it in my discord server!
 
 open-tickets v1.3.2
-
-# config for v1.4.0 beta
-> ⚠️ This is the new config file! ⚠️ 
-> 
-> So don't use this yet
