@@ -1,8 +1,4 @@
-# config for v1.4.0 beta
-> ⚠️ This is the new config file! ⚠️
-> 
-> So don't use this yet
-
+# config for v2.0.0
 ## main config
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
@@ -22,3 +18,5 @@
 |enabled|no|boolean|/|Enable the status from the bot.|
 |type|no|string|PLAYING, LISTENING or WATCHING|The type of status.|
 |text|no|string|/|The text in the status.|
+
+# more comming soon
