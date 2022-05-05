@@ -5,10 +5,10 @@ You can install the latest version of node.js on their [website](https://nodejs.
 If you installed node.js successful, you can run `npm install` in the command prompt and all the required modules will be installed.
 
 ### Where is the config file documentation?
-You can find it [here](Config)
+You can find it [here](Config-v2.0.0)
 
 ### How to start the bot?
-If you successfully installed all the npm modules (see above), you can run `npm start`
+If you successfully installed all the npm modules, you can run `npm start`
 
 ### Do I need to know discord.js?
 Technically not, but it is useful to know if there is an error.
