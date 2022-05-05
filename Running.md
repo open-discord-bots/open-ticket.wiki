@@ -3,7 +3,7 @@ These commands can be executed in the console or terminal.
 ## starting
 Use `npm start` to start open-ticket. This is the normal mode.
 
-## clear database
+## clear the database
 To clear the database you can use `npm run cleardata`.
 
 WARNING: Do not use this if you have **any tickets open** while running this command, these tickets will not work anymore & **they can cause errors**!
