@@ -3,7 +3,7 @@
 - [about](/DJj123dj/open-ticket/wiki/Home#about)
 - [features](/DJj123dj/open-ticket/wiki/Home#features)
 - [images](/DJj123dj/open-ticket/wiki/Home#images)
-### [installation](/DJj123dj/open-ticket/wiki/Instalation)
+### [installation](/DJj123dj/open-ticket/wiki/Installation)
 ### [running](/DJj123dj/open-ticket/wiki/Running)
 ### config
 - [config (v1.3.2)](/DJj123dj/open-ticket/wiki/Config)
