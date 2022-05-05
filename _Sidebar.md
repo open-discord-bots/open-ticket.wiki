@@ -18,3 +18,4 @@
 - [config (v1.3.2)](/DJj123dj/open-ticket/wiki/Config-v1.3.2)
 
 ### [Q&A](/DJj123dj/open-ticket/wiki/Q&A)
+### [Changelog](/DJj123dj/open-ticket/wiki/Changelog)
