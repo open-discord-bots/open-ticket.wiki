@@ -1,13 +1,7 @@
 ## node.js 16
 **You need node.js 16 to run this project!**
 
-### global installation
-You can install it via [here](https://nodejs.org/en/download)
-
-### local installation
-If you want to use node.js 16 in this project only, you can emulate it with `npm install node@16`!
-
-That way node.js 16 is only installed in open ticket
+You can install it on their [website](https://nodejs.org/en/download)
 
 ## packages
 The following packages are required!
