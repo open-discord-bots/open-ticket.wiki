@@ -20,3 +20,4 @@
 |text|no|string|/|The text in the status.|
 
 # more comming soon
+I don't have much time, but i will work on this in the future!
