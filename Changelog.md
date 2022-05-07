@@ -1,3 +1,33 @@
+# v2.0.0
+**added:**
+- 1 new ticket type (ticket, website, **reaction roles**)
+- you can now create unlimited tickets
+- you can now create multiple ticket messages
+- slash commands
+- multiple admin roles
+- category is now configurable per ticket
+- the prefix can now be edited without the "ticket" part
+- we have a WIKI!
+- you can customize most of the embeds
+- there are now 2 options: close or delete
+- transcripts are saved in a TXT file
+- debug mode & better error handling
+- dynamic database system
+
+**fixed:**
+- the config has now a lot of new options
+- some old bugs
+- checker.js is more effective
+- moved all the core scripts to "core" instead of "commands"
+- we have a slightly darker logo now :)
+- there are a lot of small things that changed, i'm not gonna write them all in the changelog
+
+**removed:**
+- the cleardatabase command (can now be done with the console)
+- the documentation in the repository itself (moved to wiki)
+- the layout part in the config (maybe a cooler system in the future)
+- the custom messages option (part of it in ticket options & another part in localisation in the future)
+
 # v1.3.2
 **added:**
 - an alias for !resetdatabase: !resetdb
