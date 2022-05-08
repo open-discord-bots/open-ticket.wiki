@@ -13,6 +13,10 @@ If you successfully installed all the npm modules, you can run `npm start`
 ### Do I need to know discord.js?
 Technically not, but it is useful to know if there is an error.
 
+### how to create slash commands?
+First you need to put your server id in the config (server_id). Then you can run the command `npm run slashEnable`!
+Wait until it's finished, and reload your discord! (if you want to delete the commands, you can do that with `npm run slashDisable`
+
 ### Why do I get this error?
 **Invalid token:**
 
