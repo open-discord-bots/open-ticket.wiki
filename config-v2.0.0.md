@@ -19,5 +19,17 @@
 |type|no|string|PLAYING, LISTENING or WATCHING|The type of status.|
 |text|no|string|/|The text in the status.|
 
+## system
+| Name | Required | Type | Choose from | Information |
+|-|-|-|-|-|
+|ticket_channel|no|string (channel id)|/|The id of the channel where you want to put the ticket msg.|
+|max_allowed_tickets|yes|number|1 up to infinite|The maximum amount of open ticket per user.|
+|enable_DM_Messages|no|boolean|/|enable dm messages when an action is done.|
+|has@everyoneaccess|no|boolean|/|Can everyone acces a ticket (for testing).|
+|member_role|yes|string (role id)|/|This role can't access tickets.|
+|enable_transcript|no|boolean|/|enable transcripts in the server.|
+|enable_DM_transcript|no|boolean|/|enable transcripts in DM.|
+|transcript_channel|only when "enable_transcript" is true|string (channel id)|/|the channel to send transcripts to.|
+
 # more comming soon
 I don't have much time, but i will work on this in the future!
