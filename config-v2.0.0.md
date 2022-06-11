@@ -75,10 +75,10 @@ They must come **after the default options**!!
 |mode|yes|string|add,remove or add&remove|The mode: add = only add the roles, remove = only remove the roles, add&remove = add if you don't have them else remove.|
 |enableDMMessage|no|boolean|/|Enable the message when you click on this button.|
 
-## messages
+# messages
 Options is an **array** of values, so everything that is below can stand multiple times in the array!
 
-### values
+## values
 These options are required in each ticket!
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
