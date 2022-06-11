@@ -1,4 +1,4 @@
-# config for v2.0.0
+# config for v2.1.0
 # main config
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
