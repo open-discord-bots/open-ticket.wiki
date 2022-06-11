@@ -56,7 +56,6 @@ They must come **after the default options**!!
 |category|no|string (category id)|/|The category for this ticket (leave empty for none).|
 |message|only if "enableDMMessage" is "true"|string|/|A message send in dm when you create a ticket.|
 |enableDMMessage|no|boolean|/|Enable the message when you create a ticket.|
-|ticketmessage|no|string|/|The message in the embed in the start of a ticket.|
 
 ## website options
 These are the options if your **type is "website"**!!
@@ -89,7 +88,7 @@ These options are required in each ticket!
 |footer|only when "enableFooter" is "true"|string|/|The footer in the embed.|
 |enableThumbnail|no|boolean|/|Enable the thumbnail (more at "thumbnail" value).|
 |thumbnail|only when "enableThumbnail" is "true"|string (url)|valid image url|The thumbnail in the embed.|
-|color|yes|string (hex color or valid color)|/|The embed color (valid color info on seprate page).|
+|color|yes|string (hex color)|/|The embed color.|
 |options|yes|string array (option id's)|/|An array of option id's to show below this embed.|
 |enableTicketsExplaination|no|boolean|/|Show the name & description from the buttons below.|
 |enableMaxTicketsWarning|no|boolean|/|Show the warning for maximum allowed amount of tickets.|
