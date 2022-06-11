@@ -3,13 +3,12 @@
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
 |bot_name|yes|boolean|/|The name of the bot.|
-|main_color|yes|string (hex color)|/|The color used in most of the embeds.|
+|main_color|yes|string (hex color or valid color)|/|The color used in most of the embeds (valid color info on separate page).|
 |server_id|no (recommended)|string (server id)|/|The server id to create slash commands in.|
 |auth_token|yes|string (token)|/|Your bot's token.|
 |main_adminroles|yes (at least 1)|string array (role id's)|/|Your bot's token.|
 |prefix|yes|string|/|The prefix in text commands.|
-|logs|no|boolean|/|If you want logs in the console.|
-|~~language_file~~|no|~~string~~|~~/~~|**NOT WORKING YET!**|
+|language_file|yes|string|english, dutch or custom|The language of the bot (if you want to help translate, create a ticket in our server!)|
 |credits|no|boolean|/|Open Ticket credits in embeds. (please leave this on! 😄)|
 
 # status
