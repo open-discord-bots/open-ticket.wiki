@@ -31,5 +31,50 @@
 |enable_DM_transcript|no|boolean|/|enable transcripts in DM.|
 |transcript_channel|only when "enable_transcript" is true|string (channel id)|/|the channel to send transcripts to.|
 
+## options
+Options is an **array** of values, it can change from type to type
+
+### default options
+These options are required in each ticket!
+| Name | Required | Type | Choose from | Information |
+|-|-|-|-|-|
+|id|yes|string (max length = 20)|/|The id of this ticket required in later steps.|
+|name|yes|string|/|The name of this ticket, this is used in embeds.|
+|description|no|string|/|The description of this ticket, this is used in embeds.|
+|icon|no|string (emoji)|all valid emojis|The icon used in buttons & embeds for this ticket.|
+|label|no|string|/|The label of the button of this ticket.|
+|type|yes|string|"ticket", "website" or "role"|The type of this ticket, important in later steps.|
+
+### ticket options
+These are the options if your **type is "ticket"**!!
+They must come **after the default options**!!
+| Name | Required | Type | Choose from | Information |
+|-|-|-|-|-|
+|color|yes|string|gray,blue,green,red,none|The color of the button from this ticket.|
+|adminroles|yes|string array (discord roles)|/|These roles are admins in this ticket.|
+|channelprefix|yes|string|/|The prefix of the channel name (before the name).|
+|category|no|string (category id)|/|The category for this ticket (leave empty for none).|
+|message|only if "enableDMMessage" is "true"|string|/|A message send in dm when you create a ticket.|
+|enableDMMessage|no|boolean|/|Enable the message when you create a ticket.|
+|ticketmessage|no|string|/|The message in the embed in the start of a ticket.|
+
+### website options
+These are the options if your **type is "website"**!!
+They must come **after the default options**!!
+| Name | Required | Type | Choose from | Information |
+|-|-|-|-|-|
+|url|yes|string (url)|a valid url|The url that you go to when clicking on the button.|
+
+### role options
+These are the options if your **type is "role"**!!
+They must come **after the default options**!!
+| Name | Required | Type | Choose from | Information |
+|-|-|-|-|-|
+|color|yes|string|gray,blue,green,red,none|The color of the button.|
+|roles|yes|string array (discord roles)|/|These roles are added/removed when clicked.|
+|mode|yes|string|add,remove or add&remove|The mode: add = only add the roles, remove = only remove the roles, add&remove = add if you don't have them else remove.|
+|enableDMMessage|no|boolean|/|Enable the message when you click on this button.|
+
+
 # more comming soon
 I don't have much time, but i will work on this in the future!
