@@ -75,6 +75,21 @@ They must come **after the default options**!!
 |mode|yes|string|add,remove or add&remove|The mode: add = only add the roles, remove = only remove the roles, add&remove = add if you don't have them else remove.|
 |enableDMMessage|no|boolean|/|Enable the message when you click on this button.|
 
+## messages
+Options is an **array** of values, so everything that is below can stand multiple times in the array!
 
-# more comming soon
-I don't have much time, but i will work on this in the future!
+### values
+These options are required in each ticket!
+| Name | Required | Type | Choose from | Information |
+|-|-|-|-|-|
+|id|yes|string (max length = 20)|/|The id of this message required in the discord command.|
+|name|yes|string|/|The name of this message, this is the title in the embed.|
+|description|yes|string|/|The description of this message, this is the description in the embed.|
+|enableFooter|no|boolean|/|Enable the footer (more at "footer" value).|
+|footer|only when "enableFooter" is "true"|string|/|The footer in the embed.|
+|enableThumbnail|no|boolean|/|Enable the thumbnail (more at "thumbnail" value).|
+|thumbnail|only when "enableThumbnail" is "true"|string (url)|valid image url|The thumbnail in the embed.|
+|color|yes|string (hex color or valid color)|/|The embed color (valid color info on seprate page).|
+|options|yes|string array (option id's)|/|An array of option id's to show below this embed.|
+|enableTicketsExplaination|no|boolean|/|Show the name & description from the buttons below.|
+|enableMaxTicketsWarning|no|boolean|/|Show the warning for maximum allowed amount of tickets.|
