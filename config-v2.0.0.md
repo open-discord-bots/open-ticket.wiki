@@ -1,5 +1,5 @@
 # config for v2.0.0
-## main config
+# main config
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
 |bot_name|yes|boolean|/|The name of the bot.|
@@ -12,14 +12,14 @@
 |~~language_file~~|no|~~string~~|~~/~~|**NOT WORKING YET!**|
 |credits|no|boolean|/|Open Ticket credits in embeds. (please leave this on! 😄)|
 
-## status
+# status
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
 |enabled|no|boolean|/|Enable the status from the bot.|
 |type|no|string|PLAYING, LISTENING or WATCHING|The type of status.|
 |text|no|string|/|The text in the status.|
 
-## system
+# system
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
 |ticket_channel|no|string (channel id)|/|The id of the channel where you want to put the ticket msg.|
@@ -31,10 +31,10 @@
 |enable_DM_transcript|no|boolean|/|enable transcripts in DM.|
 |transcript_channel|only when "enable_transcript" is true|string (channel id)|/|the channel to send transcripts to.|
 
-## options
+# options
 Options is an **array** of values, it can change from type to type
 
-### default options
+## default options
 These options are required in each ticket!
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
@@ -45,7 +45,7 @@ These options are required in each ticket!
 |label|no|string|/|The label of the button of this ticket.|
 |type|yes|string|"ticket", "website" or "role"|The type of this ticket, important in later steps.|
 
-### ticket options
+## ticket options
 These are the options if your **type is "ticket"**!!
 They must come **after the default options**!!
 | Name | Required | Type | Choose from | Information |
@@ -58,14 +58,14 @@ They must come **after the default options**!!
 |enableDMMessage|no|boolean|/|Enable the message when you create a ticket.|
 |ticketmessage|no|string|/|The message in the embed in the start of a ticket.|
 
-### website options
+## website options
 These are the options if your **type is "website"**!!
 They must come **after the default options**!!
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
 |url|yes|string (url)|a valid url|The url that you go to when clicking on the button.|
 
-### role options
+## role options
 These are the options if your **type is "role"**!!
 They must come **after the default options**!!
 | Name | Required | Type | Choose from | Information |
