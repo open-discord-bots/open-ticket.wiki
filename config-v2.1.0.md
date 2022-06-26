@@ -8,14 +8,14 @@
 |auth_token|yes|string (token)|/|Your bot's token.|
 |main_adminroles|yes (at least 1)|string array (role id's)|/|Your bot's token.|
 |prefix|yes|string|/|The prefix in text commands.|
-|language_file|yes|string|english, dutch or custom|The language of the bot (if you want to help translate, create a ticket in our server!)|
+|language_file|yes|string|`english`,`dutch`,`romanian` or `custom`|The language of the bot (if you want to help translate, create a ticket in our server!)|
 |credits|no|boolean|/|Open Ticket credits in embeds. (please leave this on! 😄)|
 
 # status
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
 |enabled|no|boolean|/|Enable the status from the bot.|
-|type|no|string|PLAYING, LISTENING or WATCHING|The type of status.|
+|type|no|string|`PLAYING`, `LISTENING` or `WATCHING`|The type of status.|
 |text|no|string|/|The text in the status.|
 
 # system
@@ -43,14 +43,14 @@ These options are required in each ticket!
 |description|no|string|/|The description of this ticket, this is used in embeds.|
 |icon|no|string (emoji)|all valid emojis|The icon used in buttons & embeds for this ticket.|
 |label|no|string|/|The label of the button of this ticket.|
-|type|yes|string|"ticket", "website" or "role"|The type of this ticket, important in later steps.|
+|type|yes|string|`ticket`, `website` or `role`|The type of this ticket, important in later steps.|
 
 ## ticket options
 These are the options if your **type is "ticket"**!!
 They must come **after the default options**!!
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
-|color|yes|string|gray,blue,green,red,none|The color of the button from this ticket.|
+|color|yes|string|`gray`,`blue`,`green`,`red`,`none`|The color of the button from this ticket.|
 |adminroles|yes|string array (discord roles)|/|These roles are admins in this ticket.|
 |channelprefix|yes|string|/|The prefix of the channel name (before the name).|
 |category|no|string (category id)|/|The category for this ticket (leave empty for none).|
@@ -70,9 +70,9 @@ These are the options if your **type is "role"**!!
 They must come **after the default options**!!
 | Name | Required | Type | Choose from | Information |
 |-|-|-|-|-|
-|color|yes|string|gray,blue,green,red,none|The color of the button.|
+|color|yes|string|`gray`,`blue`,`green`,`red`,`none|The color of the button.|
 |roles|yes|string array (discord roles)|/|These roles are added/removed when clicked.|
-|mode|yes|string|add,remove or add&remove|The mode: add = only add the roles, remove = only remove the roles, add&remove = add if you don't have them else remove.|
+|mode|yes|string|`add`, `remove` or `add&remove`|The mode: add = only add the roles, remove = only remove the roles, add&remove = add if you don't have them else remove.|
 |enableDMMessage|no|boolean|/|Enable the message when you click on this button.|
 
 # messages
