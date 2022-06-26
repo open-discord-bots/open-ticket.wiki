@@ -26,6 +26,7 @@
 |enable_DM_Messages|no|boolean|/|enable dm messages when an action is done.|
 |has@everyoneaccess|no|boolean|/|Can everyone acces a ticket (for testing).|
 |member_role|yes|string (role id)|/|This role can't access tickets.|
+|closeMode|yes|string|`normal` or `adminonly`|Can everyone or only admins close a ticket.|
 |enable_transcript|no|boolean|/|enable transcripts in the server.|
 |enable_DM_transcript|no|boolean|/|enable transcripts in DM.|
 |transcript_channel|only when "enable_transcript" is true|string (channel id)|/|the channel to send transcripts to.|
