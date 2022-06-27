@@ -18,5 +18,10 @@
 - [config (v2.0.0)](/DJj123dj/open-ticket/wiki/Config-v2.0.0)
 - [config (v1.3.2)](/DJj123dj/open-ticket/wiki/Config-v1.3.2)
 
+### [permissions](/DJj123dj/open-ticket/wiki/Permissions)
+- [re-open](/DJj123dj/open-ticket/wiki/Config-v2.1.0#re-open)
+- [close](/DJj123dj/open-ticket/wiki/Config-v2.1.0#close)
+- [delete, remove, add & rename](/DJj123dj/open-ticket/wiki/Permissions#delete-rename-remove--add)
+
 ### [Q&A](/DJj123dj/open-ticket/wiki/Q&A)
 ### [Changelog](/DJj123dj/open-ticket/wiki/Changelog)
