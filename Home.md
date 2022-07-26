@@ -5,24 +5,31 @@
 
 # about
 Open-Ticket is one of the most advanced open-source ticketing systems for discord.
-There are monthly updates & many features like transcripts & buttons.
+There are monthly updates & many features like transcripts, slash commands *and a dashboard*!! (dashboard comming soon)
 
 # features
 - discord interaction buttons
 - slash & text commands
-- close or delete tickets
-- translation possible
+- close, delete & re-open tickets
+- translation in 8 different languages
 - dynamic database system
 - transcripts
-- add/remove users from ticket
-- custom colors & name
-- create custom ticket names, icons & colors
+- add/remove users from a ticket
+- custom colors & name for embeds
+- customise your ticket
 - create url buttons for websites
-- uses discord.js 13
-- configure your own ticket options
-- remove credits if you want
-- unlimited tickets at the same time
-- localisation in +5 languages (soon™)
+- create reaction roles
+- build with discord.js v14
+- configure everything per ticket
+- remove credits if you want :(
+- unlimited tickets spread over multiple messages
+
+*comming soon:*
+- dashboard
+- view transcripts in dashboard
+- share transcripts
+- close with reason
+- more translation
 
 # images
 Soon™️
