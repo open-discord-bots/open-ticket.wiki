@@ -32,4 +32,4 @@ There are monthly updates & many features like transcripts, slash commands *and 
 - more translation
 
 # images
-Soon™️
+images are on our website: [click here to go to the website](https://www.dj-dj.be/projects/open-ticket)
