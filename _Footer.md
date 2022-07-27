@@ -1,1 +1,1 @@
-**Open-Ticket v2.0.0** © DJdj Development
+**Open-Ticket v2.4.0** © DJdj Development
