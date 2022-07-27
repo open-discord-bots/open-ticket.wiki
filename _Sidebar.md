@@ -7,6 +7,7 @@
 ### [installation](/DJj123dj/open-ticket/wiki/Installation)
 - [node.js 16](/DJj123dj/open-ticket/wiki/Installation#nodejs-16)
 - [npm packages](/DJj123dj/open-ticket/wiki/Installation#packages)
+- [npm packages](/DJj123dj/open-ticket/wiki/Installation#gateaway-intents)
 
 ### [running](/DJj123dj/open-ticket/wiki/Running)
 - [starting](/DJj123dj/open-ticket/wiki/Running#starting)
