@@ -14,7 +14,7 @@
 - [clear the database](/DJj123dj/open-ticket/wiki/Running#clear-the-database)
 - [slash commands](/DJj123dj/open-ticket/wiki/Running#slash-commands)
 
-### [config](/DJj123dj/open-ticket/wiki/Config-v2.1.0)
+### [config](/DJj123dj/open-ticket/wiki/Config-v2.4.0)
 - [config (v2.4.0)](/DJj123dj/open-ticket/wiki/Config-v2.4.0) (latest)
 - [config (v2.1.0)](/DJj123dj/open-ticket/wiki/Config-v2.1.0)
 - [config (v2.0.0)](/DJj123dj/open-ticket/wiki/Config-v2.0.0)
